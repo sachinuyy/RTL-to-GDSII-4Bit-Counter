@@ -1,0 +1,34 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# LibreLane generated runs
+runs/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Simulation-generated files
+*.vcd
+*.vvp
+
+# Temporary build outputs
+build/
+dist/
+simulation/counter_test

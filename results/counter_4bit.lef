@@ -1,0 +1,119 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO counter_4bit
+  CLASS BLOCK ;
+  FOREIGN counter_4bit ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 34.945 BY 45.665 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 12.100 10.640 13.700 32.880 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 17.540 28.980 19.140 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 8.800 10.640 10.400 32.880 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 14.240 28.980 15.840 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 24.520 0.600 25.120 ;
+    END
+  END clk
+  PIN count[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met3 ;
+        RECT 34.345 16.360 34.945 16.960 ;
+    END
+  END count[0]
+  PIN count[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met3 ;
+        RECT 34.345 17.720 34.945 18.320 ;
+    END
+  END count[1]
+  PIN count[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met3 ;
+        RECT 34.345 21.800 34.945 22.400 ;
+    END
+  END count[2]
+  PIN count[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.702900 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 25.880 0.600 26.480 ;
+    END
+  END count[3]
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 20.440 0.600 21.040 ;
+    END
+  END en
+  PIN rst
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 23.160 0.600 23.760 ;
+    END
+  END rst
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 29.170 32.725 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 28.980 32.725 ;
+      LAYER met1 ;
+        RECT 3.290 10.640 28.980 32.880 ;
+      LAYER met2 ;
+        RECT 3.310 10.695 27.970 32.825 ;
+      LAYER met3 ;
+        RECT 0.600 26.880 34.345 32.805 ;
+        RECT 1.000 22.800 34.345 26.880 ;
+        RECT 1.000 22.760 33.945 22.800 ;
+        RECT 0.600 21.440 33.945 22.760 ;
+        RECT 1.000 21.400 33.945 21.440 ;
+        RECT 1.000 20.040 34.345 21.400 ;
+        RECT 0.600 18.720 34.345 20.040 ;
+        RECT 0.600 15.960 33.945 18.720 ;
+        RECT 0.600 10.715 34.345 15.960 ;
+  END
+END counter_4bit
+END LIBRARY
+
